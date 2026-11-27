@@ -4,7 +4,7 @@
 MediVault is a frontend-based medical document organizer designed to help users store, manage, and access their personal health documents in one place.
 
 ## Problem Statement
-People often keep medical reports in scattered folders and struggle to locate documents when needed.
+People often keep medical reports in scattered folders and struggle to locate them when needed.
 
 ## Features
 - User registration and login interface
@@ -16,6 +16,7 @@ People often keep medical reports in scattered folders and struggle to locate do
 - Share documents using supported browser features
 - Expiry reminders
 - Dashboard and user settings
+- Access Protection
 
 ## Technologies Used
 - HTML5
